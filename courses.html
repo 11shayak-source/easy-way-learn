@@ -71,6 +71,10 @@
         /* --- SCROLL REVEALS --- */
         .reveal-up { opacity: 0; transform: translateY(35px); transition: all 0.65s ease-out; }
         .reveal-up.active { opacity: 1; transform: translateY(0); }
+        .reveal-left { opacity: 0; transform: translateX(-35px); transition: all 0.65s ease-out; }
+        .reveal-left.active { opacity: 1; transform: translateX(0); }
+        .reveal-right { opacity: 0; transform: translateX(35px); transition: all 0.65s ease-out; }
+        .reveal-right.active { opacity: 1; transform: translateX(0); }
 
         /* --- PULSING BUTTONS --- */
         .pulse-btn { animation: pulseShadow 2s infinite; transition: all 0.3s ease; }
@@ -230,6 +234,46 @@
             <p class="text-base md:text-xl text-[var(--body-text-color)] mb-4 max-w-2xl mx-auto leading-relaxed reveal-up font-semibold px-2" style="animation-delay: 0.2s;">
                 Select your desired educational tier below. Proceed through our secure gateway to finalize your registration and instantly unlock your curriculum.
             </p>
+        </div>
+    </section>
+
+    <!-- INSTRUCTION & METHODOLOGY SECTION -->
+    <section class="py-10 md:py-16 px-4 md:px-16 relative z-10 border-t border-b border-gray-200 bg-white mb-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-10 md:mb-14 reveal-up">
+                <h3 class="text-2xl sm:text-3xl md:text-5xl font-bold text-[var(--navy)]">Easy Learning Framework</h3>
+                <p class="text-base md:text-lg mt-3 font-semibold text-gray-700">Our Structured Methodology for Success</p>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 md:gap-10">
+                <div class="glass-panel p-6 md:p-10 reveal-left border-l-4 border-[var(--saffron)] bg-gray-50">
+                    <h4 class="text-xl md:text-2xl font-bold text-[var(--navy)] mb-5 uppercase tracking-wider border-b border-gray-200 pb-3">Core Instructions</h4>
+                    <div class="space-y-4 md:space-y-5 text-[var(--body-text-color)]">
+                        <div class="flex flex-col sm:flex-row gap-1 sm:gap-4 border-b border-gray-200 pb-3">
+                            <span class="font-bold text-[var(--navy)] sm:min-w-[140px] uppercase text-sm md:text-base">Pronunciation</span>
+                            <span class="font-medium text-base md:text-lg">Download "Spell & Pronounce" etc. from Google</span>
+                        </div>
+                        <div class="flex flex-col sm:flex-row gap-1 sm:gap-4 border-b border-gray-200 pb-3">
+                            <span class="font-bold text-[var(--navy)] sm:min-w-[140px] uppercase text-sm md:text-base">Videos</span>
+                            <span class="font-medium text-base md:text-lg">Go through chronologically</span>
+                        </div>
+                        <div class="flex flex-col sm:flex-row gap-1 sm:gap-4 border-b border-gray-200 pb-3">
+                            <span class="font-bold text-[var(--navy)] sm:min-w-[140px] uppercase text-sm md:text-base">Note</span>
+                            <span class="font-medium text-base md:text-lg">Go through chronologically</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass-panel p-6 md:p-10 reveal-right border-l-4 border-[var(--green)] bg-gray-50">
+                    <h4 class="text-xl md:text-2xl font-bold text-[var(--navy)] mb-5 uppercase tracking-wider border-b border-gray-200 pb-3">Practice & Application</h4>
+                    <ul class="space-y-4 text-base md:text-lg font-medium text-[var(--body-text-color)]">
+                        <li class="flex gap-3"><span class="text-[var(--saffron)] text-xl shrink-0">►</span> <span>Read each lesson 3 to 4 days at a stretch. Read aloud so that you could correct your pronunciation and prepare your ears.</span></li>
+                        <li class="flex gap-3"><span class="text-[var(--saffron)] text-xl shrink-0">►</span> <span>Refer any English Composition Book for Article, Preposition, Appropriate Preposition etc. only after finishing this note very thoroughly.</span></li>
+                        <li class="flex gap-3"><span class="text-[var(--saffron)] text-xl shrink-0">►</span> <span>Translate the English passages into your own mother language.</span></li>
+                        <li class="flex gap-3"><span class="text-[var(--saffron)] text-xl shrink-0">►</span> <span>Translate the Bengali Biography of Acharya P.C.Roy into English and the English Biography into your own mother language.</span></li>
+                    </ul>
+                </div>
+            </div>
         </div>
     </section>
 
@@ -447,7 +491,7 @@
                 if (entry.isIntersecting) { entry.target.classList.add('active'); }
             });
         }, { threshold: 0.1 });
-        document.querySelectorAll('.reveal-up').forEach(el => observer.observe(el));
+        document.querySelectorAll('.reveal-up, .reveal-left, .reveal-right').forEach(el => observer.observe(el));
 
         // Ambient Canvas
         const canvas = document.getElementById('ambient-canvas');
