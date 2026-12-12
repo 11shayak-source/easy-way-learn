@@ -155,14 +155,10 @@
         }
 
         .mobile-leaf-btn {
-            transition: transform 0.2s ease, box-shadow 0.2s ease, ring 0.2s ease;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
         }
         .mobile-leaf-btn:active {
             transform: scale(0.96);
-        }
-        .mobile-leaf-btn.active-leaf {
-            box-shadow: 0 0 0 3px var(--saffron), 0 10px 20px rgba(0,0,128,0.18);
-            transform: translateY(-2px);
         }
 
         .floating-badge {
@@ -319,7 +315,7 @@
                 <h2 class="text-xs md:text-sm font-bold tracking-[0.2em] text-[var(--green)] uppercase mb-2">Living Knowledge Architecture</h2>
                 <h3 class="text-2xl sm:text-3xl md:text-5xl font-bold text-[var(--navy)]">The <span class="neon-text-tricolor">English Alphabetical Tree</span></h3>
                 <p class="text-sm sm:text-base md:text-lg mt-3 font-semibold text-gray-700 max-w-3xl mx-auto px-1">
-                    Watch how the pulsating roots of <strong>A, B, C, D, E, F, G, H...</strong> send living energy up through the Easy Learning trunk to blossom into the world's highest career goals. Tap any leaf to inspect its pathway.
+                    Watch how the pulsating roots of <strong>A, B, C, D, E, F, G, H...</strong> send living energy up through the Easy Learning trunk to blossom into the world's highest career goals. Tap any leaf to explore our Courses & Fees.
                 </p>
             </div>
 
@@ -329,53 +325,53 @@
                 <!-- MOBILE-FIRST VERTICAL TREE (Visible on Phones, Zero Horizontal Scroll) -->
                 <div class="block md:hidden">
                     <div class="text-center text-[11px] font-bold uppercase tracking-widest text-[var(--green)] mb-3">
-                        🌿 Tap Any Career Leaf Below
+                        🌿 Tap Any Career Leaf to View Courses & Fees
                     </div>
 
-                    <!-- Canopy: Career Goal Leaves -->
+                    <!-- Canopy: Career Goal Leaves (Direct Links to courses.html) -->
                     <div class="grid grid-cols-2 gap-2.5">
-                        <button onclick="selectLeaf('abroad', this)" class="mobile-leaf-btn active-leaf col-span-2 bg-gradient-to-r from-[#138808] to-[#15803d] text-white rounded-2xl p-3.5 text-center shadow-md">
+                        <a href="courses.html" class="mobile-leaf-btn col-span-2 block bg-gradient-to-r from-[#138808] to-[#15803d] text-white rounded-2xl p-3.5 text-center shadow-md">
                             <div class="font-bold text-sm">🌍 STUDY ABROAD</div>
-                            <div class="text-[11px] text-green-100 font-medium">UK • USA • Canada • Australia</div>
-                        </button>
+                            <div class="text-[11px] text-green-100 font-medium">UK • USA • Canada • Australia &rarr;</div>
+                        </a>
 
-                        <button onclick="selectLeaf('upsc', this)" class="mobile-leaf-btn bg-gradient-to-br from-[#FF9933] to-[#ea580c] text-white rounded-2xl p-3 text-center shadow-md">
+                        <a href="courses.html" class="mobile-leaf-btn block bg-gradient-to-br from-[#FF9933] to-[#ea580c] text-white rounded-2xl p-3 text-center shadow-md">
                             <div class="font-bold text-xs sm:text-sm">⚖️ UPSC / IPS</div>
                             <div class="text-[10px] text-orange-100 font-medium">Mains • Interview</div>
-                        </button>
+                        </a>
 
-                        <button onclick="selectLeaf('exams', this)" class="mobile-leaf-btn bg-gradient-to-br from-[#FF9933] to-[#ea580c] text-white rounded-2xl p-3 text-center shadow-md">
+                        <a href="courses.html" class="mobile-leaf-btn block bg-gradient-to-br from-[#FF9933] to-[#ea580c] text-white rounded-2xl p-3 text-center shadow-md">
                             <div class="font-bold text-xs sm:text-sm">🎯 IELTS & TOEFL</div>
                             <div class="text-[10px] text-orange-100 font-medium">GRE • GMAT • SAT</div>
-                        </button>
+                        </a>
 
-                        <button onclick="selectLeaf('corporate', this)" class="mobile-leaf-btn bg-gradient-to-br from-[#000080] to-[#1e3a8a] text-white rounded-2xl p-3 text-center shadow-md">
+                        <a href="courses.html" class="mobile-leaf-btn block bg-gradient-to-br from-[#000080] to-[#1e3a8a] text-white rounded-2xl p-3 text-center shadow-md">
                             <div class="font-bold text-xs sm:text-sm">💼 GLOBAL MNCs</div>
                             <div class="text-[10px] text-blue-100 font-medium">Leadership</div>
-                        </button>
+                        </a>
 
-                        <button onclick="selectLeaf('govt', this)" class="mobile-leaf-btn bg-gradient-to-br from-[#000080] to-[#1e3a8a] text-white rounded-2xl p-3 text-center shadow-md">
+                        <a href="courses.html" class="mobile-leaf-btn block bg-gradient-to-br from-[#000080] to-[#1e3a8a] text-white rounded-2xl p-3 text-center shadow-md">
                             <div class="font-bold text-xs sm:text-sm">🏛️ SSC • RBI • SSB</div>
                             <div class="text-[10px] text-blue-100 font-medium">Banking • CAT</div>
-                        </button>
+                        </a>
 
-                        <button onclick="selectLeaf('research', this)" class="mobile-leaf-btn bg-gradient-to-br from-[#138808] to-[#15803d] text-white rounded-2xl p-3 text-center shadow-md">
-                            <div class="font-bold text-xs sm:text-sm">🔬 RESEARCH</div>
+                        <a href="courses.html" class="mobile-leaf-btn block bg-gradient-to-br from-[#138808] to-[#15803d] text-white rounded-2xl p-3 text-center shadow-md">
+                            <div class="font-bold text-xs sm:text-sm">🔬 GLOBAL RESEARCH</div>
                             <div class="text-[10px] text-green-100 font-medium">STEM • PhDs</div>
-                        </button>
+                        </a>
 
-                        <button onclick="selectLeaf('daily', this)" class="mobile-leaf-btn bg-gradient-to-br from-[#138808] to-[#15803d] text-white rounded-2xl p-3 text-center shadow-md">
+                        <a href="courses.html" class="mobile-leaf-btn block bg-gradient-to-br from-[#138808] to-[#15803d] text-white rounded-2xl p-3 text-center shadow-md">
                             <div class="font-bold text-xs sm:text-sm">🗣️ DAILY LIFE</div>
                             <div class="text-[10px] text-green-100 font-medium">Travel • Fluency</div>
-                        </button>
+                        </a>
                     </div>
 
                     <!-- Animated Vertical Trunk Connector -->
                     <div class="flex flex-col items-center my-4">
                         <div class="w-1.5 h-6 bg-gradient-to-b from-[#138808] to-[#000080] rounded-full"></div>
-                        <div class="mobile-trunk-beam text-white text-[11px] font-bold tracking-[0.2em] uppercase px-5 py-2 rounded-full shadow-md my-1">
+                        <a href="courses.html" class="mobile-trunk-beam text-white text-[11px] font-bold tracking-[0.2em] uppercase px-5 py-2 rounded-full shadow-md my-1">
                             ▲ Easy Learning Core ▲
-                        </div>
+                        </a>
                         <div class="w-1.5 h-6 bg-gradient-to-b from-[#000080] to-[#FF9933] rounded-full"></div>
                     </div>
 
@@ -486,48 +482,62 @@
                             <path d="M 524 360 Q 650 360 780 355" stroke="#138808" class="energy-path" style="animation-delay: 1.7s;"/>
                         </g>
 
-                        <!-- CAREER GOAL LEAVES -->
-                        <g class="tree-leaf" onclick="selectLeaf('abroad')">
-                            <rect x="390" y="30" width="220" height="68" rx="34" fill="url(#leafGreen)" />
-                            <text x="500" y="60" text-anchor="middle" fill="#FFFFFF" font-size="15" font-weight="700">🌍 STUDY ABROAD</text>
-                            <text x="500" y="80" text-anchor="middle" fill="#E2F5E9" font-size="11" font-weight="600">UK • USA • Canada • Australia</text>
-                        </g>
+                        <!-- CAREER GOAL LEAVES (Click -> courses.html | Hover -> Preview Details) -->
+                        <a href="courses.html">
+                            <g class="tree-leaf" onmouseenter="selectLeaf('abroad')">
+                                <rect x="390" y="30" width="220" height="68" rx="34" fill="url(#leafGreen)" />
+                                <text x="500" y="60" text-anchor="middle" fill="#FFFFFF" font-size="15" font-weight="700">🌍 STUDY ABROAD</text>
+                                <text x="500" y="80" text-anchor="middle" fill="#E2F5E9" font-size="11" font-weight="600">UK • USA • Canada • Australia</text>
+                            </g>
+                        </a>
 
-                        <g class="tree-leaf" style="animation-delay: 0.4s;" onclick="selectLeaf('upsc')">
-                            <rect x="135" y="75" width="215" height="68" rx="34" fill="url(#leafSaffron)" />
-                            <text x="242" y="105" text-anchor="middle" fill="#FFFFFF" font-size="15" font-weight="700">⚖️ UPSC / IAS / IPS</text>
-                            <text x="242" y="125" text-anchor="middle" fill="#FFF7ED" font-size="11" font-weight="600">Mains • Essay • Interview</text>
-                        </g>
+                        <a href="courses.html">
+                            <g class="tree-leaf" style="animation-delay: 0.4s;" onmouseenter="selectLeaf('upsc')">
+                                <rect x="135" y="75" width="215" height="68" rx="34" fill="url(#leafSaffron)" />
+                                <text x="242" y="105" text-anchor="middle" fill="#FFFFFF" font-size="15" font-weight="700">⚖️ UPSC / IAS / IPS</text>
+                                <text x="242" y="125" text-anchor="middle" fill="#FFF7ED" font-size="11" font-weight="600">Mains • Essay • Interview</text>
+                            </g>
+                        </a>
 
-                        <g class="tree-leaf" style="animation-delay: 0.8s;" onclick="selectLeaf('exams')">
-                            <rect x="650" y="75" width="215" height="68" rx="34" fill="url(#leafSaffron)" />
-                            <text x="757" y="105" text-anchor="middle" fill="#FFFFFF" font-size="15" font-weight="700">🎯 IELTS & TOEFL</text>
-                            <text x="757" y="125" text-anchor="middle" fill="#FFF7ED" font-size="11" font-weight="600">GRE • GMAT • PTE • SAT</text>
-                        </g>
+                        <a href="courses.html">
+                            <g class="tree-leaf" style="animation-delay: 0.8s;" onmouseenter="selectLeaf('exams')">
+                                <rect x="650" y="75" width="215" height="68" rx="34" fill="url(#leafSaffron)" />
+                                <text x="757" y="105" text-anchor="middle" fill="#FFFFFF" font-size="15" font-weight="700">🎯 IELTS & TOEFL</text>
+                                <text x="757" y="125" text-anchor="middle" fill="#FFF7ED" font-size="11" font-weight="600">GRE • GMAT • PTE • SAT</text>
+                            </g>
+                        </a>
 
-                        <g class="tree-leaf" style="animation-delay: 1.2s;" onclick="selectLeaf('corporate')">
-                            <rect x="55" y="185" width="215" height="68" rx="34" fill="url(#leafNavy)" />
-                            <text x="162" y="215" text-anchor="middle" fill="#FFFFFF" font-size="15" font-weight="700">💼 GLOBAL CAREERS</text>
-                            <text x="162" y="235" text-anchor="middle" fill="#DBEAFE" font-size="11" font-weight="600">MNCs • Leadership • Diplomacy</text>
-                        </g>
+                        <a href="courses.html">
+                            <g class="tree-leaf" style="animation-delay: 1.2s;" onmouseenter="selectLeaf('corporate')">
+                                <rect x="55" y="185" width="215" height="68" rx="34" fill="url(#leafNavy)" />
+                                <text x="162" y="215" text-anchor="middle" fill="#FFFFFF" font-size="15" font-weight="700">💼 GLOBAL CAREERS</text>
+                                <text x="162" y="235" text-anchor="middle" fill="#DBEAFE" font-size="11" font-weight="600">MNCs • Leadership • Diplomacy</text>
+                            </g>
+                        </a>
 
-                        <g class="tree-leaf" style="animation-delay: 1.6s;" onclick="selectLeaf('govt')">
-                            <rect x="730" y="185" width="215" height="68" rx="34" fill="url(#leafNavy)" />
-                            <text x="837" y="215" text-anchor="middle" fill="#FFFFFF" font-size="15" font-weight="700">🏛️ SSC • RBI • SSB</text>
-                            <text x="837" y="235" text-anchor="middle" fill="#DBEAFE" font-size="11" font-weight="600">Banking • Judiciary • CAT</text>
-                        </g>
+                        <a href="courses.html">
+                            <g class="tree-leaf" style="animation-delay: 1.6s;" onmouseenter="selectLeaf('govt')">
+                                <rect x="730" y="185" width="215" height="68" rx="34" fill="url(#leafNavy)" />
+                                <text x="837" y="215" text-anchor="middle" fill="#FFFFFF" font-size="15" font-weight="700">🏛️ SSC • RBI • SSB</text>
+                                <text x="837" y="235" text-anchor="middle" fill="#DBEAFE" font-size="11" font-weight="600">Banking • Judiciary • CAT</text>
+                            </g>
+                        </a>
 
-                        <g class="tree-leaf" style="animation-delay: 2.0s;" onclick="selectLeaf('research')">
-                            <rect x="95" y="320" width="210" height="64" rx="32" fill="url(#leafGreen)" />
-                            <text x="200" y="349" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">🔬 GLOBAL RESEARCH</text>
-                            <text x="200" y="368" text-anchor="middle" fill="#E2F5E9" font-size="11" font-weight="600">STEM • PhDs • Publications</text>
-                        </g>
+                        <a href="courses.html">
+                            <g class="tree-leaf" style="animation-delay: 2.0s;" onmouseenter="selectLeaf('research')">
+                                <rect x="95" y="320" width="210" height="64" rx="32" fill="url(#leafGreen)" />
+                                <text x="200" y="349" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">🔬 GLOBAL RESEARCH</text>
+                                <text x="200" y="368" text-anchor="middle" fill="#E2F5E9" font-size="11" font-weight="600">STEM • PhDs • Publications</text>
+                            </g>
+                        </a>
 
-                        <g class="tree-leaf" style="animation-delay: 2.4s;" onclick="selectLeaf('daily')">
-                            <rect x="695" y="320" width="210" height="64" rx="32" fill="url(#leafGreen)" />
-                            <text x="800" y="349" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">🗣️ DAY-TO-DAY LIFE</text>
-                            <text x="800" y="368" text-anchor="middle" fill="#E2F5E9" font-size="11" font-weight="600">Travel • Confidence • Fluency</text>
-                        </g>
+                        <a href="courses.html">
+                            <g class="tree-leaf" style="animation-delay: 2.4s;" onmouseenter="selectLeaf('daily')">
+                                <rect x="695" y="320" width="210" height="64" rx="32" fill="url(#leafGreen)" />
+                                <text x="800" y="349" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">🗣️ DAY-TO-DAY LIFE</text>
+                                <text x="800" y="368" text-anchor="middle" fill="#E2F5E9" font-size="11" font-weight="600">Travel • Confidence • Fluency</text>
+                            </g>
+                        </a>
 
                         <!-- PULSATING ALPHABET ROOTS -->
                         <g font-weight="700" font-size="20" text-anchor="middle">
@@ -573,7 +583,7 @@
                 <div id="leaf-detail-box" class="mt-5 md:mt-6 bg-gray-50 border-l-4 border-l-[var(--navy)] p-4 sm:p-5 md:p-6 rounded-r-xl transition-all">
                     <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-2">
                         <h4 id="leaf-title" class="text-base sm:text-lg md:text-xl font-bold text-[var(--navy)]">🌍 Study Abroad — Global University Readiness</h4>
-                        <span class="text-[10px] sm:text-xs font-bold uppercase tracking-widest text-[var(--green)] bg-[rgba(19,136,8,0.1)] px-3 py-1 rounded-full self-start sm:self-auto">Selected Pathway</span>
+                        <a href="courses.html" class="text-[10px] sm:text-xs font-bold uppercase tracking-widest text-[var(--green)] bg-[rgba(19,136,8,0.1)] hover:bg-[rgba(19,136,8,0.2)] px-3 py-1 rounded-full self-start sm:self-auto transition">View Courses & Fees &rarr;</a>
                     </div>
                     <p id="leaf-desc" class="text-sm md:text-base font-medium text-[var(--body-text-color)] leading-relaxed">
                         Strong English roots empower you to clear IELTS & TOEFL effortlessly, write persuasive Statements of Purpose (SOPs), participate confidently in international university seminars, and thrive in the UK, USA, Canada, Australia, and Europe.
@@ -804,7 +814,7 @@
 
     <!-- SCRIPTS -->
     <script>
-        // Interactive English Tree Leaf Selector (Desktop + Mobile)
+        // Desktop Hover Preview for English Tree Leaves (Click navigates directly to courses.html)
         const leafData = {
             abroad: {
                 title: "🌍 Study Abroad — Global University Readiness",
@@ -836,14 +846,9 @@
             }
         };
 
-        function selectLeaf(key, btnEl) {
+        function selectLeaf(key) {
             const data = leafData[key];
             if (!data) return;
-
-            if (btnEl) {
-                document.querySelectorAll('.mobile-leaf-btn').forEach(b => b.classList.remove('active-leaf'));
-                btnEl.classList.add('active-leaf');
-            }
 
             document.getElementById('leaf-title').innerText = data.title;
             document.getElementById('leaf-desc').innerText = data.desc;
