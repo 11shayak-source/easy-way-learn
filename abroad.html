@@ -4,8 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="format-detection" content="telephone=no, address=no">
-    <meta name="description" content="Study Abroad Guide by Easy Learning. Master English proficiency, clear IELTS and TOEFL, and unlock your international academic journey.">
-    <title>Study Abroad | Easy Learning</title>
+    <meta name="description" content="Study Abroad, UPSC, IPS & Global Career Guide by Easy Learning. Master English with Southeast Asia's premier educational framework founded by Kalyan Bhattacharya.">
+    <title>Study Abroad & Global Careers | Easy Learning</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <style>
         @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
@@ -13,7 +13,7 @@
         
         :root {
             --saffron: #FF9933; --green: #138808; --navy: #000080;
-            --bg-white: #FFFFFF; --text-main: #050505; --card-light: rgba(255, 255, 255, 0.92);
+            --bg-white: #FFFFFF; --text-main: #050505; --card-light: rgba(255, 255, 255, 0.94);
             --body-text-color: #0b1120;
         }
 
@@ -96,6 +96,58 @@
         .marquee-wrapper:hover .marquee-track { animation-play-state: paused; }
         @keyframes marquee { 0% { transform: translateX(100%); } 100% { transform: translateX(-100%); } }
 
+        /* --- ENGLISH ALPHABETICAL TREE ANIMATIONS --- */
+        @keyframes rootVibrate {
+            0%, 100% { transform: scale(1) translateY(0); filter: drop-shadow(0 0 4px rgba(255, 153, 51, 0.5)); }
+            25% { transform: scale(1.08) translateY(-1.5px); filter: drop-shadow(0 0 10px rgba(255, 153, 51, 0.9)); }
+            50% { transform: scale(0.97) translateY(1px); filter: drop-shadow(0 0 6px rgba(0, 0, 128, 0.6)); }
+            75% { transform: scale(1.06) translateY(-1px); filter: drop-shadow(0 0 12px rgba(19, 136, 8, 0.85)); }
+        }
+
+        @keyframes energyFlow {
+            0% { stroke-dashoffset: 240; }
+            100% { stroke-dashoffset: 0; }
+        }
+
+        @keyframes leafFloat {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-6px) rotate(1.5deg); }
+        }
+
+        @keyframes pulseRing {
+            0% { transform: scale(0.9); opacity: 0.7; }
+            70% { transform: scale(1.4); opacity: 0; }
+            100% { transform: scale(1.4); opacity: 0; }
+        }
+
+        .root-letter {
+            animation: rootVibrate 2.4s ease-in-out infinite;
+            transform-box: fill-box;
+            transform-origin: center;
+            cursor: pointer;
+        }
+
+        .energy-path {
+            stroke-dasharray: 12 12;
+            animation: energyFlow 3s linear infinite;
+        }
+
+        .tree-leaf {
+            animation: leafFloat 4s ease-in-out infinite;
+            transform-box: fill-box;
+            transform-origin: center;
+            cursor: pointer;
+            transition: filter 0.3s ease, transform 0.3s ease;
+        }
+
+        .tree-leaf:hover {
+            filter: drop-shadow(0 8px 18px rgba(0, 0, 128, 0.28));
+        }
+
+        .floating-badge {
+            animation: leafFloat 3.5s ease-in-out infinite;
+        }
+
         /* --- MOBILE DRAWER --- */
         #mobile-menu {
             transition: transform 0.35s cubic-bezier(0.4, 0, 0.2, 1), visibility 0.35s;
@@ -141,11 +193,11 @@
     <!-- Marquee Ticker -->
     <div class="marquee-wrapper">
         <div class="marquee-track font-bold text-[11px] md:text-xs tracking-[0.15em] text-gray-800">
-            ★ Master IELTS & TOEFL ★ Global University Guidance ★ Unlock Your International Academic Journey ★ Elevate Your Future ★ 
+            ★ #1 English Mastery Framework in Southeast Asia ★ Crack UPSC, IPS, IELTS, TOEFL & GRE ★ From A-B-C Roots to Global Leadership ★ UK-Guided Mentorship ★ 
         </div>
     </div>
 
-    <!-- Official Letterhead Header (Compact on Mobile, Full on Desktop) -->
+    <!-- Official Letterhead Header -->
     <header class="relative z-40 mt-[32px] bg-white border-b-2 border-[var(--navy)] px-3 py-2.5 md:px-8 md:py-4">
         <div class="max-w-7xl mx-auto flex flex-col md:flex-row md:justify-between md:items-center gap-2">
             <div class="flex items-center gap-3 md:gap-4">
@@ -194,7 +246,7 @@
         </div>
     </nav>
 
-    <!-- Full-Screen Mobile Drawer (Always Above Everything) -->
+    <!-- Full-Screen Mobile Drawer -->
     <div id="mobile-menu" class="drawer-closed fixed inset-0 z-[200] bg-white flex flex-col justify-between p-6 overflow-y-auto">
         <div class="flex justify-between items-center border-b border-gray-200 pb-4">
             <span class="edwardian-font text-3xl font-bold text-[var(--navy)]">Easy English</span>
@@ -220,106 +272,391 @@
     </div>
 
     <!-- HERO SECTION -->
-    <section class="pt-10 pb-12 md:pt-20 md:pb-20 px-4 md:px-16 relative z-10 flex flex-col justify-center items-center text-center">
+    <section class="pt-10 pb-12 md:pt-20 md:pb-16 px-4 md:px-16 relative z-10 flex flex-col justify-center items-center text-center">
         <div class="max-w-5xl mx-auto w-full">
-            <h2 class="text-[var(--saffron)] font-bold tracking-[0.15em] md:tracking-[0.25em] uppercase text-[11px] md:text-sm mb-3 md:mb-5 reveal-up">Your Global Gateway</h2>
-            <h1 class="text-4xl sm:text-5xl md:text-7xl font-bold mb-4 md:mb-6 leading-tight reveal-up text-[var(--navy)]" style="animation-delay: 0.1s;">
-                Master English.<br>
-                <span class="neon-text-tricolor">Conquer the World.</span>
+            <div class="inline-flex items-center gap-2 bg-[rgba(255,153,51,0.12)] border border-[rgba(255,153,51,0.4)] text-[var(--navy)] px-4 py-1.5 rounded-full text-xs md:text-sm font-bold tracking-wider uppercase mb-5 reveal-up floating-badge">
+                <span>🌏</span> Southeast Asia's Premier English Mastery Portal
+            </div>
+            <h1 class="text-4xl sm:text-5xl md:text-7xl font-bold mb-5 md:mb-6 leading-tight reveal-up text-[var(--navy)]" style="animation-delay: 0.1s;">
+                One Language.<br>
+                <span class="neon-text-tricolor">Infinite Global Doors.</span>
             </h1>
-            <p class="text-base md:text-xl text-[var(--body-text-color)] mb-6 max-w-3xl mx-auto leading-relaxed reveal-up font-semibold px-2" style="animation-delay: 0.2s;">
-                Proficiency in English is the ultimate key to international academia. Whether you are aiming for the UK, USA, Canada, or Australia, our premium frameworks ensure you pass standardized exams with absolute confidence.
+            <p class="text-base md:text-xl text-[var(--body-text-color)] mb-8 max-w-3xl mx-auto leading-relaxed reveal-up font-semibold px-2" style="animation-delay: 0.2s;">
+                Whether you dream of studying at top universities in the <strong>UK, USA, Canada, or Australia</strong>, cracking <strong>UPSC & IPS</strong>, acing <strong>IELTS & TOEFL</strong>, or speaking with effortless authority in day-to-day life—everything grows from the roots of true English mastery.
             </p>
+            <div class="flex flex-col sm:flex-row gap-3 md:gap-4 justify-center reveal-up w-full max-w-md sm:max-w-none mx-auto" style="animation-delay: 0.3s;">
+                <a href="#english-tree" class="bg-[var(--navy)] text-white w-full sm:w-auto px-8 py-3.5 rounded-full font-bold text-sm md:text-base hover:scale-105 transition shadow-lg pulse-btn">Explore the English Tree 🌳</a>
+                <a href="courses.html" class="border-2 border-[var(--green)] text-[var(--green)] w-full sm:w-auto px-8 py-3.5 rounded-full font-bold text-sm md:text-base hover:bg-[rgba(19,136,8,0.06)] transition">Start Your Journey &rarr;</a>
+            </div>
         </div>
     </section>
 
-    <!-- INSTRUCTION & METHODOLOGY SECTION -->
-    <section class="py-12 md:py-24 px-4 md:px-16 relative z-10 border-t border-gray-200 bg-white">
+    <!-- INTERACTIVE ANIMATED ENGLISH ALPHABETICAL TREE -->
+    <section id="english-tree" class="py-14 md:py-24 px-4 md:px-16 relative z-10 border-t border-gray-200 bg-gradient-to-b from-gray-50 via-white to-gray-50">
         <div class="max-w-7xl mx-auto">
             <div class="text-center mb-10 md:mb-14 reveal-up">
-                <h3 class="text-2xl sm:text-3xl md:text-5xl font-bold text-[var(--navy)]">Easy Learning Framework</h3>
-                <p class="text-base md:text-lg mt-3 font-semibold text-gray-700">Our Structured Methodology for Success</p>
+                <h2 class="text-xs md:text-sm font-bold tracking-[0.2em] text-[var(--green)] uppercase mb-2">Living Knowledge Architecture</h2>
+                <h3 class="text-2xl sm:text-3xl md:text-5xl font-bold text-[var(--navy)]">The <span class="neon-text-tricolor">English Alphabetical Tree</span></h3>
+                <p class="text-base md:text-lg mt-3 font-semibold text-gray-700 max-w-3xl mx-auto">
+                    Watch how the pulsating, vibrant roots of <strong>A, B, C, D, E, F, G, H...</strong> send living energy up through the Easy Learning trunk to blossom into the world's highest career goals. Click any leaf to inspect its pathway.
+                </p>
             </div>
-            
-            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 md:gap-10">
-                <div class="glass-panel p-6 md:p-10 reveal-left border-l-4 border-[var(--saffron)] bg-gray-50">
-                    <h4 class="text-xl md:text-2xl font-bold text-[var(--navy)] mb-5 uppercase tracking-wider border-b border-gray-200 pb-3">Core Instructions</h4>
-                    <div class="space-y-4 md:space-y-5 text-[var(--body-text-color)]">
-                        <div class="flex flex-col sm:flex-row gap-1 sm:gap-4 border-b border-gray-200 pb-3">
-                            <span class="font-bold text-[var(--navy)] sm:min-w-[140px] uppercase text-sm md:text-base">Pronunciation</span>
-                            <span class="font-medium text-base md:text-lg">Download "Spell & Pronounce" etc. from Google</span>
-                        </div>
-                        <div class="flex flex-col sm:flex-row gap-1 sm:gap-4 border-b border-gray-200 pb-3">
-                            <span class="font-bold text-[var(--navy)] sm:min-w-[140px] uppercase text-sm md:text-base">Videos</span>
-                            <span class="font-medium text-base md:text-lg">Go through chronologically</span>
-                        </div>
-                        <div class="flex flex-col sm:flex-row gap-1 sm:gap-4 border-b border-gray-200 pb-3">
-                            <span class="font-bold text-[var(--navy)] sm:min-w-[140px] uppercase text-sm md:text-base">Note</span>
-                            <span class="font-medium text-base md:text-lg">Go through chronologically</span>
-                        </div>
-                    </div>
+
+            <!-- Tree Container -->
+            <div class="glass-panel p-4 sm:p-6 md:p-10 bg-white border-2 border-[rgba(0,0,128,0.12)] shadow-xl reveal-up">
+                <div class="w-full overflow-x-auto">
+                    <svg viewBox="0 0 1000 680" class="w-full min-w-[680px] h-auto mx-auto" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="trunkGrad" x1="0%" y1="100%" x2="0%" y2="0%">
+                                <stop offset="0%" stop-color="#FF9933" />
+                                <stop offset="50%" stop-color="#000080" />
+                                <stop offset="100%" stop-color="#138808" />
+                            </linearGradient>
+                            <linearGradient id="leafNavy" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#000080" />
+                                <stop offset="100%" stop-color="#1e3a8a" />
+                            </linearGradient>
+                            <linearGradient id="leafGreen" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#138808" />
+                                <stop offset="100%" stop-color="#15803d" />
+                            </linearGradient>
+                            <linearGradient id="leafSaffron" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#FF9933" />
+                                <stop offset="100%" stop-color="#ea580c" />
+                            </linearGradient>
+                            <filter id="glow">
+                                <feGaussianBlur stdDeviation="3.5" result="coloredBlur"/>
+                                <feMerge>
+                                    <feMergeNode in="coloredBlur"/>
+                                    <feMergeNode in="SourceGraphic"/>
+                                </feMerge>
+                            </filter>
+                        </defs>
+
+                        <!-- Subtle Ground Horizon -->
+                        <ellipse cx="500" cy="545" rx="440" ry="38" fill="rgba(255, 153, 51, 0.08)" />
+                        <line x1="60" y1="545" x2="940" y2="545" stroke="rgba(0,0,128,0.15)" stroke-width="2" stroke-dasharray="6 6" />
+
+                        <!-- PULSING ROOT PATHWAYS (Energy flowing UP from Alphabet Roots into Trunk) -->
+                        <g fill="none" stroke-width="3.5" stroke-linecap="round">
+                            <path d="M 140 615 Q 280 560 465 500" stroke="#FF9933" opacity="0.35"/>
+                            <path d="M 140 615 Q 280 560 465 500" stroke="#FF9933" class="energy-path" filter="url(#glow)"/>
+
+                            <path d="M 245 625 Q 360 570 475 495" stroke="#000080" opacity="0.35"/>
+                            <path d="M 245 625 Q 360 570 475 495" stroke="#000080" class="energy-path" style="animation-delay: 0.4s;"/>
+
+                            <path d="M 355 630 Q 425 575 488 490" stroke="#138808" opacity="0.35"/>
+                            <path d="M 355 630 Q 425 575 488 490" stroke="#138808" class="energy-path" style="animation-delay: 0.8s;"/>
+
+                            <path d="M 465 635 Q 485 575 498 490" stroke="#FF9933" opacity="0.35"/>
+                            <path d="M 465 635 Q 485 575 498 490" stroke="#FF9933" class="energy-path" style="animation-delay: 1.2s;"/>
+
+                            <path d="M 555 635 Q 525 575 505 490" stroke="#000080" opacity="0.35"/>
+                            <path d="M 555 635 Q 525 575 505 490" stroke="#000080" class="energy-path" style="animation-delay: 1.6s;"/>
+
+                            <path d="M 655 630 Q 585 575 515 495" stroke="#138808" opacity="0.35"/>
+                            <path d="M 655 630 Q 585 575 515 495" stroke="#138808" class="energy-path" style="animation-delay: 2.0s;"/>
+
+                            <path d="M 765 625 Q 650 570 525 500" stroke="#FF9933" opacity="0.35"/>
+                            <path d="M 765 625 Q 650 570 525 500" stroke="#FF9933" class="energy-path" style="animation-delay: 2.4s;"/>
+
+                            <path d="M 865 615 Q 720 560 535 500" stroke="#000080" opacity="0.35"/>
+                            <path d="M 865 615 Q 720 560 535 500" stroke="#000080" class="energy-path" style="animation-delay: 2.8s;"/>
+                        </g>
+
+                        <!-- MAIN TRUNK (Easy Learning Framework) -->
+                        <path d="M 465 515 Q 480 410 472 300 L 528 300 Q 520 410 535 515 Z" fill="url(#trunkGrad)" opacity="0.92" />
+                        <text x="500" y="425" text-anchor="middle" fill="#FFFFFF" font-size="13" font-weight="700" letter-spacing="2" transform="rotate(-90 500 425)">EASY LEARNING CORE</text>
+
+                        <!-- UPPER BRANCHES TO CAREER LEAVES -->
+                        <g fill="none" stroke-width="4" stroke-linecap="round">
+                            <!-- Left Branches -->
+                            <path d="M 480 310 Q 340 280 180 220" stroke="#000080" opacity="0.3"/>
+                            <path d="M 480 310 Q 340 280 180 220" stroke="#000080" class="energy-path"/>
+
+                            <path d="M 485 305 Q 370 210 265 115" stroke="#FF9933" opacity="0.3"/>
+                            <path d="M 485 305 Q 370 210 265 115" stroke="#FF9933" class="energy-path" style="animation-delay: 0.5s;"/>
+
+                            <!-- Center Branch -->
+                            <path d="M 500 300 L 500 85" stroke="#138808" opacity="0.3"/>
+                            <path d="M 500 300 L 500 85" stroke="#138808" class="energy-path" style="animation-delay: 1s;"/>
+
+                            <!-- Right Branches -->
+                            <path d="M 515 305 Q 630 210 735 115" stroke="#FF9933" opacity="0.3"/>
+                            <path d="M 515 305 Q 630 210 735 115" stroke="#FF9933" class="energy-path" style="animation-delay: 1.5s;"/>
+
+                            <path d="M 520 310 Q 660 280 820 220" stroke="#000080" opacity="0.3"/>
+                            <path d="M 520 310 Q 660 280 820 220" stroke="#000080" class="energy-path" style="animation-delay: 2s;"/>
+
+                            <!-- Lower Side Branches -->
+                            <path d="M 476 360 Q 350 360 220 355" stroke="#138808" opacity="0.3"/>
+                            <path d="M 476 360 Q 350 360 220 355" stroke="#138808" class="energy-path" style="animation-delay: 0.7s;"/>
+
+                            <path d="M 524 360 Q 650 360 780 355" stroke="#138808" opacity="0.3"/>
+                            <path d="M 524 360 Q 650 360 780 355" stroke="#138808" class="energy-path" style="animation-delay: 1.7s;"/>
+                        </g>
+
+                        <!-- CAREER GOAL LEAVES (CANOPY) -->
+                        <!-- Leaf 1: Top Center - Study Abroad -->
+                        <g class="tree-leaf" onclick="selectLeaf('abroad')">
+                            <rect x="390" y="30" width="220" height="68" rx="34" fill="url(#leafGreen)" />
+                            <text x="500" y="60" text-anchor="middle" fill="#FFFFFF" font-size="15" font-weight="700">🌍 STUDY ABROAD</text>
+                            <text x="500" y="80" text-anchor="middle" fill="#E2F5E9" font-size="11" font-weight="600">UK • USA • Canada • Australia</text>
+                        </g>
+
+                        <!-- Leaf 2: Upper Left - UPSC & IPS -->
+                        <g class="tree-leaf" style="animation-delay: 0.4s;" onclick="selectLeaf('upsc')">
+                            <rect x="135" y="75" width="215" height="68" rx="34" fill="url(#leafSaffron)" />
+                            <text x="242" y="105" text-anchor="middle" fill="#FFFFFF" font-size="15" font-weight="700">⚖️ UPSC / IAS / IPS</text>
+                            <text x="242" y="125" text-anchor="middle" fill="#FFF7ED" font-size="11" font-weight="600">Mains • Essay • Interview</text>
+                        </g>
+
+                        <!-- Leaf 3: Upper Right - IELTS / TOEFL / GRE -->
+                        <g class="tree-leaf" style="animation-delay: 0.8s;" onclick="selectLeaf('exams')">
+                            <rect x="650" y="75" width="215" height="68" rx="34" fill="url(#leafSaffron)" />
+                            <text x="757" y="105" text-anchor="middle" fill="#FFFFFF" font-size="15" font-weight="700">🎯 IELTS & TOEFL</text>
+                            <text x="757" y="125" text-anchor="middle" fill="#FFF7ED" font-size="11" font-weight="600">GRE • GMAT • PTE • SAT</text>
+                        </g>
+
+                        <!-- Leaf 4: Mid Left - Corporate & Global MNCs -->
+                        <g class="tree-leaf" style="animation-delay: 1.2s;" onclick="selectLeaf('corporate')">
+                            <rect x="55" y="185" width="215" height="68" rx="34" fill="url(#leafNavy)" />
+                            <text x="162" y="215" text-anchor="middle" fill="#FFFFFF" font-size="15" font-weight="700">💼 GLOBAL CAREERS</text>
+                            <text x="162" y="235" text-anchor="middle" fill="#DBEAFE" font-size="11" font-weight="600">MNCs • Leadership • Diplomacy</text>
+                        </g>
+
+                        <!-- Leaf 5: Mid Right - Banking, SSC & Defense -->
+                        <g class="tree-leaf" style="animation-delay: 1.6s;" onclick="selectLeaf('govt')">
+                            <rect x="730" y="185" width="215" height="68" rx="34" fill="url(#leafNavy)" />
+                            <text x="837" y="215" text-anchor="middle" fill="#FFFFFF" font-size="15" font-weight="700">🏛️ SSC • RBI • SSB</text>
+                            <text x="837" y="235" text-anchor="middle" fill="#DBEAFE" font-size="11" font-weight="600">Banking • Judiciary • CAT</text>
+                        </g>
+
+                        <!-- Leaf 6: Lower Left - Scientific Research -->
+                        <g class="tree-leaf" style="animation-delay: 2.0s;" onclick="selectLeaf('research')">
+                            <rect x="95" y="320" width="210" height="64" rx="32" fill="url(#leafGreen)" />
+                            <text x="200" y="349" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">🔬 GLOBAL RESEARCH</text>
+                            <text x="200" y="368" text-anchor="middle" fill="#E2F5E9" font-size="11" font-weight="600">STEM • PhDs • Publications</text>
+                        </g>
+
+                        <!-- Leaf 7: Lower Right - Day-to-Day Life -->
+                        <g class="tree-leaf" style="animation-delay: 2.4s;" onclick="selectLeaf('daily')">
+                            <rect x="695" y="320" width="210" height="64" rx="32" fill="url(#leafGreen)" />
+                            <text x="800" y="349" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">🗣️ DAY-TO-DAY LIFE</text>
+                            <text x="800" y="368" text-anchor="middle" fill="#E2F5E9" font-size="11" font-weight="600">Travel • Confidence • Fluency</text>
+                        </g>
+
+                        <!-- PULSATING ALPHABET ROOTS (A B C D E F G H ... Z) -->
+                        <g font-weight="700" font-size="20" text-anchor="middle">
+                            <g class="root-letter" style="animation-delay: 0s;">
+                                <circle cx="140" cy="615" r="24" fill="#FFF7ED" stroke="#FF9933" stroke-width="3" />
+                                <text x="140" y="622" fill="#000080">A</text>
+                            </g>
+                            <g class="root-letter" style="animation-delay: 0.25s;">
+                                <circle cx="245" cy="625" r="24" fill="#EFF6FF" stroke="#000080" stroke-width="3" />
+                                <text x="245" y="632" fill="#000080">B</text>
+                            </g>
+                            <g class="root-letter" style="animation-delay: 0.5s;">
+                                <circle cx="355" cy="630" r="24" fill="#F0FDF4" stroke="#138808" stroke-width="3" />
+                                <text x="355" y="637" fill="#138808">C</text>
+                            </g>
+                            <g class="root-letter" style="animation-delay: 0.75s;">
+                                <circle cx="465" cy="635" r="24" fill="#FFF7ED" stroke="#FF9933" stroke-width="3" />
+                                <text x="465" y="642" fill="#000080">D</text>
+                            </g>
+                            <g class="root-letter" style="animation-delay: 1.0s;">
+                                <circle cx="555" cy="635" r="24" fill="#EFF6FF" stroke="#000080" stroke-width="3" />
+                                <text x="555" y="642" fill="#000080">E</text>
+                            </g>
+                            <g class="root-letter" style="animation-delay: 1.25s;">
+                                <circle cx="655" cy="630" r="24" fill="#F0FDF4" stroke="#138808" stroke-width="3" />
+                                <text x="655" y="637" fill="#138808">F</text>
+                            </g>
+                            <g class="root-letter" style="animation-delay: 1.5s;">
+                                <circle cx="765" cy="625" r="24" fill="#FFF7ED" stroke="#FF9933" stroke-width="3" />
+                                <text x="765" y="632" fill="#000080">G</text>
+                            </g>
+                            <g class="root-letter" style="animation-delay: 1.75s;">
+                                <circle cx="865" cy="615" r="24" fill="#EFF6FF" stroke="#000080" stroke-width="3" />
+                                <text x="865" y="622" fill="#000080">H</text>
+                            </g>
+                        </g>
+
+                        <!-- Root Subtitle -->
+                        <text x="500" y="672" text-anchor="middle" fill="#4B5563" font-size="12" font-weight="700" letter-spacing="3">PULSATING ROOTS OF ENGLISH: A • B • C • D • E • F • G • H ... TO Z</text>
+                    </svg>
                 </div>
 
-                <div class="glass-panel p-6 md:p-10 reveal-right border-l-4 border-[var(--green)] bg-gray-50">
-                    <h4 class="text-xl md:text-2xl font-bold text-[var(--navy)] mb-5 uppercase tracking-wider border-b border-gray-200 pb-3">Practice & Application</h4>
-                    <ul class="space-y-4 text-base md:text-lg font-medium text-[var(--body-text-color)]">
-                        <li class="flex gap-3"><span class="text-[var(--saffron)] text-xl shrink-0">►</span> <span>Read each lesson 3 to 4 days at a stretch. Read aloud so that you could correct your pronunciation and prepare your ears.</span></li>
-                        <li class="flex gap-3"><span class="text-[var(--saffron)] text-xl shrink-0">►</span> <span>Refer any English Composition Book for Article, Preposition, Appropriate Preposition etc. only after finishing this note very thoroughly.</span></li>
-                        <li class="flex gap-3"><span class="text-[var(--saffron)] text-xl shrink-0">►</span> <span>Translate the English passages into your own mother language.</span></li>
-                        <li class="flex gap-3"><span class="text-[var(--saffron)] text-xl shrink-0">►</span> <span>Translate the Bengali Biography of Acharya P.C.Roy into English and the English Biography into your own mother language.</span></li>
+                <!-- Interactive Leaf Detail Panel -->
+                <div id="leaf-detail-box" class="mt-6 bg-gray-50 border-l-4 border-l-[var(--navy)] p-5 md:p-6 rounded-r-xl transition-all">
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-2">
+                        <h4 id="leaf-title" class="text-lg md:text-xl font-bold text-[var(--navy)]">🌍 Study Abroad — Global University Readiness</h4>
+                        <span class="text-xs font-bold uppercase tracking-widest text-[var(--green)] bg-[rgba(19,136,8,0.1)] px-3 py-1 rounded-full self-start sm:self-auto">Interactive Tree Node</span>
+                    </div>
+                    <p id="leaf-desc" class="text-sm md:text-base font-medium text-[var(--body-text-color)] leading-relaxed">
+                        Strong English roots empower you to clear IELTS & TOEFL effortlessly, write persuasive Statements of Purpose (SOPs), participate confidently in international university seminars, and thrive in the UK, USA, Canada, Australia, and Europe.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CRACKING UPSC, IPS & COMPETITIVE EXAMS -->
+    <section class="py-14 md:py-24 px-4 md:px-16 relative z-10 border-t border-gray-200 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-10 md:mb-14 reveal-up">
+                <h2 class="text-xs md:text-sm font-bold tracking-[0.2em] text-[var(--saffron)] uppercase mb-2">Exam Dominance</h2>
+                <h3 class="text-2xl sm:text-3xl md:text-5xl font-bold text-[var(--navy)]">Crack <span class="text-[var(--saffron)]">UPSC, IPS</span> & Global Exams</h3>
+                <p class="text-base md:text-lg mt-3 font-semibold text-gray-700 max-w-3xl mx-auto">
+                    Mastering English isn't just about speaking—it is the sharpest competitive advantage in India's toughest civil services and international entrance examinations.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
+                <!-- UPSC & IPS -->
+                <div class="glass-panel p-6 md:p-8 reveal-up bg-gray-50 border-t-4 border-t-[var(--navy)]">
+                    <div class="text-4xl mb-4">⚖️</div>
+                    <div class="text-xs font-bold uppercase tracking-widest text-[var(--saffron)] mb-1">Civil Services</div>
+                    <h4 class="text-xl md:text-2xl font-bold text-[var(--navy)] mb-3">UPSC, IAS & IPS</h4>
+                    <ul class="space-y-2.5 text-sm md:text-base font-medium text-[var(--body-text-color)]">
+                        <li class="flex items-start gap-2"><span class="text-[var(--green)] font-bold">✓</span> <span><strong>CSAT & Compulsory English:</strong> Breeze through comprehension passages and qualifying papers without fear.</span></li>
+                        <li class="flex items-start gap-2"><span class="text-[var(--green)] font-bold">✓</span> <span><strong>Essay & Mains Precision:</strong> Articulate complex policy, ethics, and governance answers with crisp structure.</span></li>
+                        <li class="flex items-start gap-2"><span class="text-[var(--green)] font-bold">✓</span> <span><strong>Personality Test (Interview):</strong> Command the UPSC board room with poise, clarity, and executive vocabulary.</span></li>
+                    </ul>
+                </div>
+
+                <!-- IELTS, TOEFL, GRE, GMAT -->
+                <div class="glass-panel p-6 md:p-8 reveal-up bg-gray-50 border-t-4 border-t-[var(--saffron)]" style="animation-delay: 0.1s;">
+                    <div class="text-4xl mb-4">🎯</div>
+                    <div class="text-xs font-bold uppercase tracking-widest text-[var(--green)] mb-1">International Admissions</div>
+                    <h4 class="text-xl md:text-2xl font-bold text-[var(--navy)] mb-3">IELTS, TOEFL, GRE & GMAT</h4>
+                    <ul class="space-y-2.5 text-sm md:text-base font-medium text-[var(--body-text-color)]">
+                        <li class="flex items-start gap-2"><span class="text-[var(--saffron)] font-bold">✓</span> <span><strong>Band 8+ IELTS & 110+ TOEFL:</strong> Master Listening, Reading, Writing, and Speaking through deep comprehension.</span></li>
+                        <li class="flex items-start gap-2"><span class="text-[var(--saffron)] font-bold">✓</span> <span><strong>GRE / GMAT / SAT Verbal:</strong> Decode dense academic passages and analytical writing tasks with ease.</span></li>
+                        <li class="flex items-start gap-2"><span class="text-[var(--saffron)] font-bold">✓</span> <span><strong>PTE & OET:</strong> Unlock healthcare, nursing, and skilled migration pathways abroad.</span></li>
+                    </ul>
+                </div>
+
+                <!-- SSC, Banking, Defense, CAT -->
+                <div class="glass-panel p-6 md:p-8 reveal-up bg-gray-50 border-t-4 border-t-[var(--green)]" style="animation-delay: 0.2s;">
+                    <div class="text-4xl mb-4">🏛️</div>
+                    <div class="text-xs font-bold uppercase tracking-widest text-[var(--navy)] mb-1">National Competitive Exams</div>
+                    <h4 class="text-xl md:text-2xl font-bold text-[var(--navy)] mb-3">SSC, RBI, Banking & SSB</h4>
+                    <ul class="space-y-2.5 text-sm md:text-base font-medium text-[var(--body-text-color)]">
+                        <li class="flex items-start gap-2"><span class="text-[var(--navy)] font-bold">✓</span> <span><strong>SSC CGL & IBPS / SBI PO:</strong> Turn grammar, cloze tests, and error spotting into your highest-scoring section.</span></li>
+                        <li class="flex items-start gap-2"><span class="text-[var(--navy)] font-bold">✓</span> <span><strong>NDA / CDS & SSB Interviews:</strong> Excel in Group Discussions, Lecturettes, and Officer-Like communication.</span></li>
+                        <li class="flex items-start gap-2"><span class="text-[var(--navy)] font-bold">✓</span> <span><strong>CAT, CLAT & Judiciary:</strong> Build razor-sharp reading speed and legal/analytical interpretation skills.</span></li>
                     </ul>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- ACHIEVEMENTS & CREDENTIALS SECTION -->
-    <section class="py-12 md:py-24 px-4 md:px-16 relative z-10 border-t border-gray-200 bg-gray-50">
+    <!-- HOW ENGLISH HELPS IN DAY-TO-DAY LIFE -->
+    <section class="py-14 md:py-24 px-4 md:px-16 relative z-10 border-t border-gray-200 bg-gray-50">
         <div class="max-w-7xl mx-auto">
             <div class="text-center mb-10 md:mb-14 reveal-up">
-                <h3 class="text-2xl sm:text-3xl md:text-5xl font-bold text-[var(--navy)]">Academic Excellence & Recognition</h3>
-                <p class="text-base md:text-lg mt-3 font-semibold text-gray-700">Guided by proven expertise and scholarly distinction</p>
+                <h2 class="text-xs md:text-sm font-bold tracking-[0.2em] text-[var(--green)] uppercase mb-2">Real-World Empowerment</h2>
+                <h3 class="text-2xl sm:text-3xl md:text-5xl font-bold text-[var(--navy)]">How English Transforms <span class="neon-text-tricolor">Day-to-Day Life</span></h3>
+                <p class="text-base md:text-lg mt-3 font-semibold text-gray-700 max-w-3xl mx-auto">
+                    Beyond exam halls, English is your everyday passport to independence, respect, and global belonging—whether you are living abroad or building a life in India.
+                </p>
             </div>
-            
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8">
-                <div class="glass-panel p-6 md:p-8 text-center reveal-up bg-white border-t-4 border-t-[var(--navy)]">
-                    <div class="text-4xl md:text-5xl mb-3">🏛️</div>
-                    <h4 class="text-lg md:text-xl font-bold text-[var(--navy)] mb-1">Visva-Bharati University</h4>
-                    <p class="text-sm font-bold text-[var(--saffron)] mb-3">2009</p>
-                    <p class="text-sm md:text-base text-[var(--body-text-color)] font-medium">Invited as a guest lecturer for the prestigious Leonard Elmhirst Memorial Lecture at the Rural Extension Centre.</p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 md:gap-7">
+                <div class="glass-panel p-6 bg-white border-b-4 border-b-[var(--navy)] reveal-up">
+                    <div class="text-3xl mb-3">✈️</div>
+                    <h4 class="text-lg font-bold text-[var(--navy)] mb-2">Seamless Living Abroad</h4>
+                    <p class="text-sm font-medium text-[var(--body-text-color)] leading-relaxed">
+                        Handle airport immigration, rent apartments, open bank accounts, visit doctors, and navigate foreign cities independently from day one.
+                    </p>
                 </div>
-                
-                <div class="glass-panel p-6 md:p-8 text-center reveal-up bg-white border-t-4 border-t-[var(--green)]">
-                    <div class="text-4xl md:text-5xl mb-3">🔬</div>
-                    <h4 class="text-lg md:text-xl font-bold text-[var(--navy)] mb-1">Bardhaman Science Centre</h4>
-                    <p class="text-sm font-bold text-[var(--saffron)] mb-3">2017</p>
-                    <p class="text-sm md:text-base text-[var(--body-text-color)] font-medium">Invited by the Ministry of Culture, Govt. of India to deliver a Popular Science Lecture as Guest of Honour.</p>
+
+                <div class="glass-panel p-6 bg-white border-b-4 border-b-[var(--saffron)] reveal-up" style="animation-delay: 0.1s;">
+                    <div class="text-3xl mb-3">🤝</div>
+                    <h4 class="text-lg font-bold text-[var(--navy)] mb-2">Social & Cultural Confidence</h4>
+                    <p class="text-sm font-medium text-[var(--body-text-color)] leading-relaxed">
+                        Make lifelong international friends, connect with professors, land part-time student jobs abroad, and never hesitate to voice your ideas.
+                    </p>
                 </div>
-                
-                <div class="glass-panel p-6 md:p-8 text-center reveal-up bg-white border-t-4 border-t-[var(--saffron)]">
-                    <div class="text-4xl md:text-5xl mb-3">📜</div>
-                    <h4 class="text-lg md:text-xl font-bold text-[var(--navy)] mb-1">The Asiatic Society</h4>
-                    <p class="text-sm font-bold text-[var(--saffron)] mb-3">2018</p>
-                    <p class="text-sm md:text-base text-[var(--body-text-color)] font-medium">Presented a research paper on Sanskrit and its impact upon Indian Languages at the National Seminar in collaboration with ABILAC.</p>
+
+                <div class="glass-panel p-6 bg-white border-b-4 border-b-[var(--green)] reveal-up" style="animation-delay: 0.2s;">
+                    <div class="text-3xl mb-3">💻</div>
+                    <h4 class="text-lg font-bold text-[var(--navy)] mb-2">Access to Global Knowledge</h4>
+                    <p class="text-sm font-medium text-[var(--body-text-color)] leading-relaxed">
+                        Over 80% of the world's scientific research, technology, coding documentation, and top business insights are published in English.
+                    </p>
+                </div>
+
+                <div class="glass-panel p-6 bg-white border-b-4 border-b-[var(--navy)] reveal-up" style="animation-delay: 0.3s;">
+                    <div class="text-3xl mb-3">📈</div>
+                    <h4 class="text-lg font-bold text-[var(--navy)] mb-2">Everyday Career Edge</h4>
+                    <p class="text-sm font-medium text-[var(--body-text-color)] leading-relaxed">
+                        Write sharp emails, lead client meetings, negotiate salaries, and present your work with executive presence in any room.
+                    </p>
                 </div>
             </div>
-            
-            <div class="mt-10 md:mt-16 reveal-up glass-panel p-6 md:p-8 bg-white max-w-3xl mx-auto flex flex-col sm:flex-row items-center gap-6 border-l-4 border-l-[var(--navy)]">
-                <div class="w-28 h-28 md:w-32 md:h-32 rounded-full overflow-hidden border-4 border-[var(--navy)] shrink-0 bg-gray-200">
-                    <img src="Kalyan_Sir_Files/kalyansir.jpeg" alt="Kalyan Bhattacharya" class="w-full h-full object-cover object-top" onerror="this.src='https://via.placeholder.com/150'">
+        </div>
+    </section>
+
+    <!-- WHY WE ARE THE BEST IN SOUTHEAST ASIA -->
+    <section class="py-14 md:py-24 px-4 md:px-16 relative z-10 border-t border-gray-200 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-10 md:mb-14 reveal-up">
+                <h2 class="text-xs md:text-sm font-bold tracking-[0.2em] text-[var(--saffron)] uppercase mb-2">Unmatched Educational Leadership</h2>
+                <h3 class="text-2xl sm:text-3xl md:text-5xl font-bold text-[var(--navy)]">Why Easy Learning is <span class="text-[var(--green)]">#1 in Southeast Asia</span></h3>
+                <p class="text-base md:text-lg mt-3 font-semibold text-gray-700 max-w-3xl mx-auto">
+                    Students across India and Southeast Asia choose Easy Learning for Study Abroad and competitive English because we don't teach shortcuts—we build permanent linguistic mastery.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 md:gap-10 items-stretch">
+                <div class="glass-panel p-6 md:p-10 bg-gray-50 border-l-4 border-l-[var(--navy)] reveal-left flex flex-col justify-between">
+                    <div>
+                        <h4 class="text-xl md:text-2xl font-bold text-[var(--navy)] mb-5">What Sets Us Apart Across Southeast Asia</h4>
+                        <ul class="space-y-4 text-sm md:text-base font-medium text-[var(--body-text-color)]">
+                            <li class="flex items-start gap-3">
+                                <span class="bg-[var(--navy)] text-white w-6 h-6 rounded-full flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">1</span>
+                                <span><strong>Authentic UK-Trained Mentorship:</strong> Designed by Kalyan Bhattacharya (M.Sc. UK, Ex. CEO UK), giving you real British & international communication standards—not textbook theory.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="bg-[var(--saffron)] text-white w-6 h-6 rounded-full flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">2</span>
+                                <span><strong>Mother-Tongue Bridge Method:</strong> Inspired by Rabindranath Tagore's philosophy, we connect your native language directly to English so you think and translate naturally without fear.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="bg-[var(--green)] text-white w-6 h-6 rounded-full flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">3</span>
+                                <span><strong>Zero Rote Memorization:</strong> We build your roots from A–Z phonetics, sentence architecture, and reading aloud—ensuring lifelong fluency for Study Abroad, UPSC, and global careers.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="bg-[var(--navy)] text-white w-6 h-6 rounded-full flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">4</span>
+                                <span><strong>Charity Trust Affordability:</strong> World-class English education starting at just ₹299—making elite international preparation accessible to every ambitious student in Southeast Asia.</span>
+                            </li>
+                        </ul>
+                    </div>
                 </div>
-                <div class="text-center sm:text-left">
-                    <h4 class="text-xl md:text-2xl font-bold text-[var(--navy)]">Kalyan Bhattacharya</h4>
-                    <p class="text-xs md:text-sm font-bold uppercase tracking-widest text-[var(--saffron)] mt-0.5">Chairman</p>
-                    <p class="text-base md:text-lg font-bold text-[var(--green)] mt-1">M.Sc. (UK), Ex. CEO (UK)</p>
-                    <p class="text-sm md:text-base font-medium mt-1.5 text-[var(--body-text-color)]">Contact E: <a href="mailto:easyenglish1948@gmail.com" class="text-[var(--navy)] underline">easyenglish1948@gmail.com</a></p>
+
+                <!-- CTA Showcase Card -->
+                <div class="glass-panel p-6 md:p-10 bg-[var(--navy)] text-white reveal-right flex flex-col justify-center items-center text-center relative overflow-hidden">
+                    <div class="text-5xl mb-4">🌏✨</div>
+                    <h4 class="text-2xl md:text-3xl font-bold mb-4 text-white">Ready to Conquer the World?</h4>
+                    <p class="text-sm md:text-base text-gray-200 mb-8 max-w-md leading-relaxed font-medium">
+                        Plant your roots in the Easy Learning Framework today and watch your future grow toward global universities, UPSC/IPS ranks, and fearless everyday fluency.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 w-full justify-center">
+                        <a href="courses.html" class="bg-[var(--saffron)] text-black px-8 py-3.5 rounded-full font-bold text-sm md:text-base hover:brightness-110 transition shadow-lg pulse-btn">
+                            Enroll in Courses &rarr;
+                        </a>
+                        <a href="tel:7596909888" class="border-2 border-white text-white px-8 py-3.5 rounded-full font-bold text-sm md:text-base hover:bg-white/10 transition">
+                            📞 Call: 7596 909 888
+                        </a>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- SMART FOOTER -->
-    <footer class="border-t border-gray-200 py-12 md:py-16 px-6 md:px-16 relative z-10 bg-white">
+    <footer class="border-t border-gray-200 py-12 md:py-16 px-6 md:px-16 relative z-10 bg-gray-50">
         <div class="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 text-center sm:text-left">
             <div>
                 <div class="flex items-center gap-2 justify-center sm:justify-start mb-4">
@@ -328,7 +665,7 @@
                     <span class="text-xl font-bold tracking-tighter neon-text-tricolor">LEARNING</span>
                 </div>
                 <p class="text-[var(--body-text-color)] text-sm mb-4 leading-relaxed mx-auto sm:mx-0 max-w-[250px] font-medium">Premium Interactive Experience. Hosted on high-performance infrastructure for unparalleled speed and reliability.</p>
-                <div class="glass-panel p-3 bg-gray-50 border border-gray-200 inline-block">
+                <div class="glass-panel p-3 bg-white border border-gray-200 inline-block">
                     <p class="text-xs font-bold text-[var(--navy)]">TRUST REG: IV- 160400379 / 2025</p>
                     <p class="text-xs mt-0.5 font-semibold text-gray-700">80G, 12A, NITI AYOG Certified</p>
                 </div>
@@ -338,6 +675,7 @@
                 <ul class="space-y-2.5 text-sm text-[var(--body-text-color)] font-semibold">
                     <li><a href="founder.html" class="hover:text-[var(--saffron)] transition">About the Founder</a></li>
                     <li><a href="wings.html" class="hover:text-[var(--saffron)] transition">Trust & Wings</a></li>
+                    <li><a href="courses.html" class="hover:text-[var(--saffron)] transition">Courses & Fees</a></li>
                     <li><a href="story.html" class="hover:text-[var(--saffron)] transition">Our Story Details</a></li>
                 </ul>
             </div>
@@ -365,12 +703,15 @@
             </div>
             <div class="flex-grow p-4 overflow-y-auto space-y-4 bg-gray-50" id="botHistory">
                 <div class="bg-white border border-gray-200 p-3 rounded-2xl rounded-tl-sm text-sm text-[var(--body-text-color)] shadow-sm font-semibold">
-                    Greetings! 🤖 Do you have any questions about studying abroad, IELTS, or TOEFL preparation?
+                    Greetings! 🤖 Ask me how Easy Learning helps you crack UPSC, IPS, IELTS, or prepare for Study Abroad!
                 </div>
             </div>
             <div class="p-3 border-t border-gray-200 bg-white grid grid-cols-1 gap-2">
-                <button onclick="sendMsg('Do you help with IELTS?')" class="text-sm bg-gray-100 hover:bg-gray-200 border border-gray-300 py-2.5 px-4 rounded-xl transition text-left text-[var(--body-text-color)] font-semibold">
-                    Do you help with IELTS?
+                <button onclick="sendMsg('How does it help with UPSC & IPS?')" class="text-sm bg-gray-100 hover:bg-gray-200 border border-gray-300 py-2.5 px-4 rounded-xl transition text-left text-[var(--body-text-color)] font-semibold">
+                    How does it help with UPSC & IPS?
+                </button>
+                <button onclick="sendMsg('Do you help with IELTS & Study Abroad?')" class="text-sm bg-gray-100 hover:bg-gray-200 border border-gray-300 py-2.5 px-4 rounded-xl transition text-left text-[var(--body-text-color)] font-semibold">
+                    Do you help with IELTS & Study Abroad?
                 </button>
             </div>
         </div>
@@ -381,7 +722,49 @@
 
     <!-- SCRIPTS -->
     <script>
-        // Mobile Drawer Logic (with body scroll lock)
+        // Interactive English Tree Leaf Selector
+        const leafData = {
+            abroad: {
+                title: "🌍 Study Abroad — Global University Readiness",
+                desc: "Strong English roots empower you to clear IELTS & TOEFL effortlessly, write persuasive Statements of Purpose (SOPs), participate confidently in international university seminars, and thrive in the UK, USA, Canada, Australia, and Europe."
+            },
+            upsc: {
+                title: "⚖️ UPSC, IAS & IPS — Civil Services Mastery",
+                desc: "From clearing the Compulsory English and CSAT comprehension papers to writing high-scoring Mains essays and commanding the final Personality Test (Interview), fluent English gives UPSC & IPS aspirants a decisive edge."
+            },
+            exams: {
+                title: "🎯 IELTS, TOEFL, GRE & GMAT — Top Global Scores",
+                desc: "Our chronological methodology trains your ear, pronunciation, reading comprehension, and analytical writing so you hit Band 8+ in IELTS, 110+ in TOEFL, and top percentiles in GRE, GMAT, PTE, and SAT."
+            },
+            corporate: {
+                title: "💼 Global Careers & Executive Leadership",
+                desc: "Step into multinational corporations, diplomacy, consulting, and international business with the ability to present, negotiate, and lead teams across borders with clarity and confidence."
+            },
+            govt: {
+                title: "🏛️ SSC CGL, RBI, Banking & SSB Defense",
+                desc: "Master grammar, vocabulary, comprehension, and spoken articulation to dominate SSC, IBPS/SBI PO, RBI Grade B, Judiciary, CAT, and NDA/CDS SSB interviews."
+            },
+            research: {
+                title: "🔬 Global Scientific Research & Publications",
+                desc: "Access over 80% of the world's scientific literature, publish research papers in international journals, and pursue funded PhDs and fellowships abroad."
+            },
+            daily: {
+                title: "🗣️ Day-to-Day Life — Fearless Everyday Fluency",
+                desc: "Navigate foreign airports, housing, healthcare, banking, and social circles effortlessly—turning English into a natural, confident part of your daily life."
+            }
+        };
+
+        function selectLeaf(key) {
+            const data = leafData[key];
+            if (!data) return;
+            document.getElementById('leaf-title').innerText = data.title;
+            document.getElementById('leaf-desc').innerText = data.desc;
+            const box = document.getElementById('leaf-detail-box');
+            box.classList.add('ring-2', 'ring-[var(--saffron)]');
+            setTimeout(() => box.classList.remove('ring-2', 'ring-[var(--saffron)]'), 600);
+        }
+
+        // Mobile Drawer Logic
         const menuBtn = document.getElementById('menu-btn');
         const closeMenuBtn = document.getElementById('close-menu-btn');
         const mobileMenu = document.getElementById('mobile-menu');
@@ -456,11 +839,13 @@
 
             setTimeout(() => {
                 document.getElementById(typingId).remove();
-                let reply = msg.includes('IELTS') 
-                    ? "Yes! Our premium models specifically target all four pillars of IELTS: Reading, Writing, Listening, and Speaking to ensure you achieve high band scores. 🌍" 
-                    : "We prepare you for the world's top universities!";
-                
-                reply += `<br><br><a href="courses.html" class="inline-block bg-[var(--green)] text-white px-4 py-2 rounded-full font-bold text-xs shadow-md">Click here to Enroll &rarr;</a>`;
+                let reply = "";
+                if (msg.includes('UPSC')) {
+                    reply = "Strong English roots help you breeze through CSAT, Compulsory English, Mains Essay writing, and speak with executive confidence in the UPSC/IPS interview! ⚖️";
+                } else {
+                    reply = "Yes! Our UK-guided framework prepares you for IELTS, TOEFL, GRE, and fearless day-to-day living abroad across the UK, USA, Canada, and Australia. 🌍";
+                }
+                reply += `<br><br><a href="courses.html" class="inline-block bg-[var(--green)] text-white px-4 py-2 rounded-full font-bold text-xs shadow-md">Explore Courses &rarr;</a>`;
 
                 botHistory.innerHTML += `<div class="bg-white border border-gray-200 p-3 rounded-2xl rounded-tl-sm text-sm text-[var(--body-text-color)] mr-8 shadow-sm font-semibold">🤖 ${reply}</div>`;
                 botHistory.scrollTop = botHistory.scrollHeight;
