@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="format-detection" content="telephone=no, address=no">
-    <meta name="description" content="Trust and Wings - Explore the official credentials, media archives, and initiatives of Easy Learning.">
+    <meta name="description" content="Trust and Wings - Explore the official credentials, media archives, Science Club briefing, and initiatives of Easy Learning.">
     <title>Trust & Wings | Easy Learning</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <style>
@@ -17,7 +17,7 @@
             --body-text-color: #0b1120;
         }
 
-        body { 
+        html, body { 
             font-family: 'Space Grotesk', sans-serif; 
             background-color: var(--bg-white); 
             color: var(--body-text-color); 
@@ -99,6 +99,48 @@
         /* --- MEDIA STYLES --- */
         .video-container { border-radius: 1rem; overflow: hidden; border: 3px solid var(--navy); background: #000; position: relative; aspect-ratio: 16 / 9; width: 100%; }
         .video-container video { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+        /* --- SCIENCE CLUB ANIMATIONS --- */
+        @keyframes spinSlow {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+        @keyframes spinReverse {
+            from { transform: rotate(360deg); }
+            to { transform: rotate(0deg); }
+        }
+        @keyframes nucleusPulse {
+            0%, 100% { transform: scale(1); filter: drop-shadow(0 0 6px rgba(255, 153, 51, 0.6)); }
+            50% { transform: scale(1.18); filter: drop-shadow(0 0 14px rgba(19, 136, 8, 0.85)); }
+        }
+        @keyframes bubbleRise {
+            0% { transform: translateY(14px) scale(0.5); opacity: 0; }
+            30% { opacity: 0.95; }
+            100% { transform: translateY(-28px) scale(1.15); opacity: 0; }
+        }
+        @keyframes waveFloat {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-7px); }
+        }
+        @keyframes circuitGlow {
+            0%, 100% { stroke-dashoffset: 60; opacity: 0.5; }
+            50% { stroke-dashoffset: 0; opacity: 1; }
+        }
+        @keyframes starTwinkle {
+            0%, 100% { opacity: 0.35; transform: scale(0.85); }
+            50% { opacity: 1; transform: scale(1.25); }
+        }
+
+        .atom-orbit-1 { transform-origin: 60px 60px; animation: spinSlow 7s linear infinite; }
+        .atom-orbit-2 { transform-origin: 60px 60px; animation: spinReverse 9s linear infinite; }
+        .atom-orbit-3 { transform-origin: 60px 60px; animation: spinSlow 11s linear infinite; }
+        .atom-nucleus { transform-origin: 60px 60px; animation: nucleusPulse 2.4s ease-in-out infinite; }
+        .flask-bubble-1 { animation: bubbleRise 2.2s ease-in infinite; }
+        .flask-bubble-2 { animation: bubbleRise 2.7s ease-in infinite 0.7s; }
+        .flask-bubble-3 { animation: bubbleRise 2.0s ease-in infinite 1.3s; }
+        .science-float { animation: waveFloat 3.6s ease-in-out infinite; }
+        .circuit-line { stroke-dasharray: 20 10; animation: circuitGlow 2.6s linear infinite; }
+        .twinkle-star { transform-box: fill-box; transform-origin: center; animation: starTwinkle 2.2s ease-in-out infinite; }
 
         /* --- MOBILE DRAWER --- */
         #mobile-menu {
@@ -242,11 +284,12 @@
                 <span class="neon-text-tricolor">Core Wings.</span>
             </h1>
             <p class="text-base md:text-xl text-[var(--body-text-color)] mb-7 md:mb-10 max-w-3xl mx-auto leading-relaxed reveal-up font-semibold px-2" style="animation-delay: 0.2s;">
-                Transparency, verification, and community impact. Explore our official documents, media features, and the Hand in Hand initiatives.
+                Transparency, verification, and community impact. Explore our official documents, media features, Science Club wing, and the Hand in Hand initiatives.
             </p>
             <div class="flex flex-col sm:flex-row gap-3 md:gap-4 justify-center reveal-up w-full max-w-md sm:max-w-none mx-auto" style="animation-delay: 0.3s;">
-                <a href="#documents" class="bg-[var(--navy)] text-white w-full sm:w-auto px-8 py-3.5 rounded-full font-bold hover:scale-105 transition shadow-lg pulse-btn text-sm md:text-base">View Official Documents</a>
-                <a href="#videos" class="border-2 border-[var(--navy)] text-[var(--navy)] w-full sm:w-auto px-8 py-3.5 rounded-full font-bold hover:bg-[rgba(0,0,128,0.05)] transition text-sm md:text-base">Watch Media Archives</a>
+                <a href="#documents" class="bg-[var(--navy)] text-white w-full sm:w-auto px-7 py-3.5 rounded-full font-bold hover:scale-105 transition shadow-lg pulse-btn text-sm md:text-base">View Official Documents</a>
+                <a href="#videos" class="border-2 border-[var(--navy)] text-[var(--navy)] w-full sm:w-auto px-7 py-3.5 rounded-full font-bold hover:bg-[rgba(0,0,128,0.05)] transition text-sm md:text-base">Watch Media Archives</a>
+                <a href="#science-club" class="border-2 border-[var(--green)] text-[var(--green)] w-full sm:w-auto px-7 py-3.5 rounded-full font-bold hover:bg-[rgba(19,136,8,0.06)] transition text-sm md:text-base">Explore Science Club 🔬</a>
             </div>
         </div>
     </section>
@@ -377,6 +420,189 @@
         </div>
     </section>
 
+    <!-- SECTION 4: SCIENCE CLUB BRIEFING & ANIMATED LAB -->
+    <section id="science-club" class="py-14 md:py-24 px-4 md:px-16 relative z-10 bg-gradient-to-b from-white via-[#f8fafc] to-white border-t border-gray-200">
+        <div class="max-w-7xl mx-auto">
+            
+            <!-- Header with Animated Atom -->
+            <div class="flex flex-col items-center text-center mb-10 md:mb-16 reveal-up">
+                <div class="mb-4 science-float">
+                    <svg width="96" height="96" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" aria-label="Animated Science Atom">
+                        <g class="atom-orbit-1">
+                            <ellipse cx="60" cy="60" rx="46" ry="18" fill="none" stroke="#000080" stroke-width="2.5" opacity="0.8"/>
+                            <circle cx="106" cy="60" r="4.5" fill="#FF9933"/>
+                        </g>
+                        <g class="atom-orbit-2" transform="rotate(60 60 60)">
+                            <ellipse cx="60" cy="60" rx="46" ry="18" fill="none" stroke="#138808" stroke-width="2.5" opacity="0.8"/>
+                            <circle cx="14" cy="60" r="4.5" fill="#000080"/>
+                        </g>
+                        <g class="atom-orbit-3" transform="rotate(120 60 60)">
+                            <ellipse cx="60" cy="60" rx="46" ry="18" fill="none" stroke="#FF9933" stroke-width="2.5" opacity="0.85"/>
+                            <circle cx="106" cy="60" r="4.5" fill="#138808"/>
+                        </g>
+                        <circle cx="60" cy="60" r="10" fill="url(#sciNucleus)" class="atom-nucleus"/>
+                        <defs>
+                            <radialGradient id="sciNucleus">
+                                <stop offset="0%" stop-color="#FF9933"/>
+                                <stop offset="60%" stop-color="#000080"/>
+                                <stop offset="100%" stop-color="#138808"/>
+                            </radialGradient>
+                        </defs>
+                    </svg>
+                </div>
+                <span class="inline-block bg-[rgba(19,136,8,0.1)] text-[var(--green)] text-xs font-bold tracking-[0.2em] uppercase px-4 py-1.5 rounded-full mb-3">
+                    Hands-On Innovation Wing
+                </span>
+                <h3 class="text-3xl sm:text-4xl md:text-5xl font-bold text-[var(--navy)]">
+                    Easy Learning <span class="neon-text-tricolor">Science Club</span>
+                </h3>
+                <p class="text-sm sm:text-base md:text-lg font-semibold text-gray-700 max-w-3xl mx-auto mt-3 leading-relaxed">
+                    Science is not meant to be memorized from silent pages—it is meant to be questioned, tested, built, and experienced. Our Science Club transforms young learners into practical thinkers and fearless innovators.
+                </p>
+            </div>
+
+            <!-- Science Club Briefing Philosophy & Motto -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 md:gap-10 mb-12 md:mb-16">
+                <!-- Left: Foundational Philosophy -->
+                <div class="glass-panel p-6 md:p-9 bg-white border-l-4 border-l-[var(--navy)] reveal-left flex flex-col justify-between">
+                    <div>
+                        <div class="text-xs font-bold uppercase tracking-widest text-[var(--saffron)] mb-2">Science Club Briefing</div>
+                        <h4 class="text-xl md:text-2xl font-bold text-[var(--navy)] mb-4">Our Vision, Inspiration & Motto</h4>
+                        <p class="text-sm md:text-base text-[var(--body-text-color)] font-medium leading-relaxed mb-4">
+                            Echoing the timeless wisdom of <strong>Rabindranath Tagore</strong>—that true education awakens curiosity through nature and joyful exploration—and <strong>Albert Einstein’s</strong> conviction that imagination and questioning matter far more than rote memorization, our Science Club bridges classroom theory with real-world experimentation.
+                        </p>
+                        <p class="text-sm md:text-base text-[var(--body-text-color)] font-medium leading-relaxed mb-5">
+                            Guided by our founder <strong>Kalyan Bhattacharya</strong> (recognized as Guest of Honour at the <strong>Bardhaman Science Centre, NCSM, Ministry of Culture, Govt. of India</strong>), students explore practical physics, everyday chemistry, electronics, and mathematics using accessible, hands-on tools.
+                        </p>
+                        <div class="bg-[rgba(19,136,8,0.06)] border border-[rgba(19,136,8,0.25)] rounded-xl p-4">
+                            <p class="text-xs font-bold uppercase tracking-widest text-[var(--green)] mb-1">Our Science Club Motto</p>
+                            <p class="text-sm md:text-base font-bold italic text-[var(--navy)]">
+                                "Observe deeply, question fearlessly, experiment with your own hands, and walk hand in hand toward scientific truth."
+                            </p>
+                        </div>
+                    </div>
+                    <div class="mt-6">
+                        <a href="Kalyan_Sir_Files/Science_Club_Briefing.pdf" target="_blank" class="inline-flex items-center justify-center gap-2 w-full sm:w-auto bg-[var(--navy)] text-white px-7 py-3 rounded-xl font-bold text-sm hover:bg-blue-900 transition shadow-md pulse-btn">
+                            📄 Read Official Science Club Briefing (PDF)
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right: Global STEM Impact & Research Data -->
+                <div class="glass-panel p-6 md:p-9 bg-white border-l-4 border-l-[var(--green)] reveal-right flex flex-col justify-between">
+                    <div>
+                        <div class="text-xs font-bold uppercase tracking-widest text-[var(--green)] mb-2">Global STEM Research</div>
+                        <h4 class="text-xl md:text-2xl font-bold text-[var(--navy)] mb-4">Why Science Clubs Matter Worldwide</h4>
+                        <p class="text-sm md:text-base text-[var(--body-text-color)] font-medium leading-relaxed mb-5">
+                            Across the globe, leading educational institutions—including <strong>UNESCO’s Global Engagement Network for Science (GENS)</strong>—champion youth science clubs as the single most effective bridge between textbook concepts and real-world innovation.
+                        </p>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div class="bg-gray-50 border border-gray-200 rounded-xl p-4">
+                                <div class="text-2xl md:text-3xl font-bold text-[var(--navy)]">353+ Clubs</div>
+                                <div class="text-xs font-bold text-[var(--saffron)] uppercase tracking-wider mt-0.5">65 Countries (UNESCO GENS)</div>
+                                <p class="text-xs font-medium text-gray-700 mt-1.5">Uniting young innovators globally through hands-on STEM and maker challenges.</p>
+                            </div>
+                            <div class="bg-gray-50 border border-gray-200 rounded-xl p-4">
+                                <div class="text-2xl md:text-3xl font-bold text-[var(--green)]">+46%</div>
+                                <div class="text-xs font-bold text-[var(--navy)] uppercase tracking-wider mt-0.5">Problem-Solving Boost</div>
+                                <p class="text-xs font-medium text-gray-700 mt-1.5">Design-based, practical STEM activities dramatically improve analytical reasoning.</p>
+                            </div>
+                            <div class="bg-gray-50 border border-gray-200 rounded-xl p-4">
+                                <div class="text-2xl md:text-3xl font-bold text-[var(--saffron)]">30–40%</div>
+                                <div class="text-xs font-bold text-[var(--green)] uppercase tracking-wider mt-0.5">STEM Career Growth</div>
+                                <p class="text-xs font-medium text-gray-700 mt-1.5">Projected expansion of science, AI, and engineering careers in India over the next decade.</p>
+                            </div>
+                            <div class="bg-gray-50 border border-gray-200 rounded-xl p-4">
+                                <div class="text-2xl md:text-3xl font-bold text-[var(--navy)]">Simple Tools</div>
+                                <div class="text-xs font-bold text-[var(--saffron)] uppercase tracking-wider mt-0.5">Higher Retention</div>
+                                <p class="text-xs font-medium text-gray-700 mt-1.5">Studies confirm experiments using everyday equipment outperform passive lecture learning.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Interactive Animated Lab Activities Grid -->
+            <div class="text-center mb-8 reveal-up">
+                <h4 class="text-xl sm:text-2xl md:text-3xl font-bold text-[var(--navy)]">What Happens Inside Our <span class="text-[var(--saffron)]">Science Club</span></h4>
+                <p class="text-sm md:text-base font-semibold text-gray-600 mt-1.5">Four active pillars of curiosity, experimentation, and discovery</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 md:gap-7">
+                
+                <!-- Card 1: Practical Chemistry (Animated Bubbling Flask) -->
+                <div class="glass-panel p-6 bg-white border-t-4 border-t-[var(--green)] reveal-up flex flex-col items-center text-center">
+                    <div class="mb-4">
+                        <svg width="72" height="72" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Flask Neck & Body -->
+                            <path d="M32 14 H48 M34 14 V30 L18 62 C16 66 19 70 24 70 H56 C61 70 64 66 62 62 L46 30 V14" fill="none" stroke="#000080" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                            <!-- Glowing Liquid -->
+                            <path d="M24 52 H56 L60 62 C61 65 59 68 55 68 H25 C21 68 19 65 20 62 Z" fill="rgba(19, 136, 8, 0.28)"/>
+                            <!-- Rising Bubbles -->
+                            <circle cx="35" cy="56" r="3" fill="#138808" class="flask-bubble-1"/>
+                            <circle cx="44" cy="58" r="2.5" fill="#FF9933" class="flask-bubble-2"/>
+                            <circle cx="39" cy="50" r="2" fill="#000080" class="flask-bubble-3"/>
+                        </svg>
+                    </div>
+                    <h5 class="text-lg font-bold text-[var(--navy)] mb-2">Microscience & Chemistry</h5>
+                    <p class="text-sm font-medium text-[var(--body-text-color)] leading-relaxed">
+                        Safe, hands-on chemical reactions, pH and water-quality testing, and everyday material science that turn abstract formulas into visible results.
+                    </p>
+                </div>
+
+                <!-- Card 2: Physics & Optics (Animated Atom/Motion) -->
+                <div class="glass-panel p-6 bg-white border-t-4 border-t-[var(--navy)] reveal-up flex flex-col items-center text-center" style="animation-delay: 0.1s;">
+                    <div class="mb-4">
+                        <svg width="72" height="72" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="40" cy="40" r="26" fill="none" stroke="#FF9933" stroke-width="2" stroke-dasharray="6 4" class="atom-orbit-1" style="transform-origin: 40px 40px;"/>
+                            <circle cx="40" cy="40" r="16" fill="none" stroke="#000080" stroke-width="2.5" stroke-dasharray="8 4" class="atom-orbit-2" style="transform-origin: 40px 40px;"/>
+                            <circle cx="40" cy="40" r="7" fill="#000080" class="atom-nucleus" style="transform-origin: 40px 40px;"/>
+                        </svg>
+                    </div>
+                    <h5 class="text-lg font-bold text-[var(--navy)] mb-2">Physics, Optics & Mechanics</h5>
+                    <p class="text-sm font-medium text-[var(--body-text-color)] leading-relaxed">
+                        Building simple machines, exploring light prisms, magnetism, and laws of motion through live demonstrations and student-built models.
+                    </p>
+                </div>
+
+                <!-- Card 3: Electronics & Circuits (Animated Glowing Circuit) -->
+                <div class="glass-panel p-6 bg-white border-t-4 border-t-[var(--saffron)] reveal-up flex flex-col items-center text-center" style="animation-delay: 0.2s;">
+                    <div class="mb-4">
+                        <svg width="72" height="72" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="24" y="24" width="32" height="32" rx="6" fill="rgba(255,153,51,0.12)" stroke="#000080" stroke-width="2.5"/>
+                            <path d="M40 8 V24 M40 56 V72 M8 40 H24 M56 40 H72 M20 20 L26 26 M54 54 L60 60" stroke="#FF9933" stroke-width="2.5" stroke-linecap="round" class="circuit-line"/>
+                            <circle cx="40" cy="40" r="6" fill="#138808" class="atom-nucleus" style="transform-origin: 40px 40px;"/>
+                        </svg>
+                    </div>
+                    <h5 class="text-lg font-bold text-[var(--navy)] mb-2">Electronics & Prototyping</h5>
+                    <p class="text-sm font-medium text-[var(--body-text-color)] leading-relaxed">
+                        Hands-on breadboard circuits, sensors, solar-powered projects, and foundational engineering logic to prepare students for modern STEM fields.
+                    </p>
+                </div>
+
+                <!-- Card 4: Observation & Inquiry (Animated Stars) -->
+                <div class="glass-panel p-6 bg-white border-t-4 border-t-[var(--green)] reveal-up flex flex-col items-center text-center" style="animation-delay: 0.3s;">
+                    <div class="mb-4">
+                        <svg width="72" height="72" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="40" cy="42" r="22" fill="rgba(0,0,128,0.06)" stroke="#000080" stroke-width="2.5"/>
+                            <path d="M24 44 Q40 28 56 44" fill="none" stroke="#138808" stroke-width="2.5"/>
+                            <circle cx="24" cy="20" r="3" fill="#FF9933" class="twinkle-star"/>
+                            <circle cx="58" cy="18" r="3.5" fill="#138808" class="twinkle-star" style="animation-delay: 0.6s;"/>
+                            <circle cx="40" cy="14" r="2.5" fill="#000080" class="twinkle-star" style="animation-delay: 1.2s;"/>
+                            <circle cx="40" cy="42" r="5" fill="#FF9933" class="atom-nucleus" style="transform-origin: 40px 42px;"/>
+                        </svg>
+                    </div>
+                    <h5 class="text-lg font-bold text-[var(--navy)] mb-2">Scientific Inquiry & Seminars</h5>
+                    <p class="text-sm font-medium text-[var(--body-text-color)] leading-relaxed">
+                        Group discussions, hypothesis testing, environmental observation, and science communication—building the confidence to explain ideas clearly.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
     <!-- SMART FOOTER -->
     <footer class="border-t border-gray-200 py-12 md:py-16 px-6 md:px-16 relative z-10 bg-white">
         <div class="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 text-center sm:text-left">
@@ -424,12 +650,15 @@
             </div>
             <div class="flex-grow p-4 overflow-y-auto space-y-4 bg-gray-50" id="botHistory">
                 <div class="bg-white border border-gray-200 p-3 rounded-2xl rounded-tl-sm text-sm text-[var(--body-text-color)] shadow-sm font-semibold">
-                    Greetings! 🤖 Do you have any questions regarding our Official Documents or the Hand in Hand Initiative?
+                    Greetings! 🤖 Do you have any questions regarding our Official Documents, Science Club, or the Hand in Hand Initiative?
                 </div>
             </div>
             <div class="p-3 border-t border-gray-200 bg-white grid grid-cols-1 gap-2">
                 <button onclick="sendMsg('Tell me about Hand in Hand')" class="text-sm bg-gray-100 hover:bg-gray-200 border border-gray-300 py-2.5 px-4 rounded-xl transition text-left font-semibold text-[var(--body-text-color)]">
                     Tell me about Hand in Hand
+                </button>
+                <button onclick="sendMsg('Tell me about the Science Club')" class="text-sm bg-gray-100 hover:bg-gray-200 border border-gray-300 py-2.5 px-4 rounded-xl transition text-left font-semibold text-[var(--body-text-color)]">
+                    Tell me about the Science Club
                 </button>
             </div>
         </div>
@@ -522,9 +751,14 @@
 
             setTimeout(() => {
                 document.getElementById(typingId).remove();
-                let reply = msg.includes('Hand') 
-                    ? "The Hand in Hand initiative focuses on student support and parent guidance, backed by verified structural blueprints! 🤝" 
-                    : "You can view all our credentials in the gallery above!";
+                let reply = "";
+                if (msg.includes('Hand')) {
+                    reply = "The Hand in Hand initiative focuses on student support and parent guidance, backed by verified structural blueprints! 🤝";
+                } else if (msg.includes('Science')) {
+                    reply = "Our Science Club fosters hands-on experiments in physics, microscience chemistry, electronics, and scientific inquiry—scroll down to explore the animated Science Club section! 🔬";
+                } else {
+                    reply = "You can view all our credentials and Science Club briefing right on this page!";
+                }
                 
                 reply += `<br><br><a href="courses.html" class="inline-block bg-[var(--green)] text-white px-4 py-2 rounded-full font-bold text-xs shadow-md">Click here to Enroll &rarr;</a>`;
 
