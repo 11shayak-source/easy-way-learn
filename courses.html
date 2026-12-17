@@ -534,8 +534,10 @@
         const uploadText = document.getElementById('upload-text');
         const submitBtn = document.getElementById('submit-verification-btn');
         const spinner = document.getElementById('loading-spinner');
+        let selectedCoursePrice = null;
 
         function openCheckout(courseName, price) {
+            selectedCoursePrice = price;
             document.getElementById('modal-course-name').innerText = courseName;
             document.getElementById('modal-course-price').innerText = "Total: ₹" + price;
             
@@ -573,8 +575,15 @@
             submitBtn.style.display = 'none';
             spinner.style.display = 'block';
 
+            let redirectUrl = 'https://youtu.be/2UzQeTJw18g';
+            if (selectedCoursePrice === 299) {
+                redirectUrl = 'https://youtu.be/lDWl-IaWulY';
+            } else if (selectedCoursePrice === 499) {
+                redirectUrl = 'https://youtu.be/Zqj5npEiBo0';
+            }
+
             setTimeout(() => {
-                window.location.href = 'https://youtu.be/2UzQeTJw18g';
+                window.location.href = redirectUrl;
             }, 2000);
         }
 
